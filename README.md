@@ -17,12 +17,11 @@ Streaming TPS, time-to-first-token, token totals, and provider-specific configur
 
 Requires OMP. Verified with OMP 19.8.14. The plugin has no npm dependencies; a separate Bun installation is only needed to run development checks.
 
-This repository is private. Authenticate GitHub CLI as an account with repository access, then clone and link:
+This repository is public. No GitHub account or login is required; clone and link:
 
 ```sh
-gh auth login
 mkdir -p ~/Documents
-gh repo clone hootpy/pi-token-speed-omp ~/Documents/pi-token-speed-omp
+git clone https://github.com/hootpy/pi-token-speed-omp.git ~/Documents/pi-token-speed-omp
 omp plugin link ~/Documents/pi-token-speed-omp
 omp plugin doctor --load-extensions
 ```
