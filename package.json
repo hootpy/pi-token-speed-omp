@@ -1,0 +1,32 @@
+{
+  "name": "pi-token-speed-omp",
+  "version": "0.12.0-omp.1",
+  "description": "Local OMP-native port of pi-token-speed, using built-in settings dialogs instead of legacy pi-tui components.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Gabriel Sanhueza",
+  "contributors": [
+    "hootpy"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hootpy/pi-token-speed-omp.git"
+  },
+  "homepage": "https://github.com/hootpy/pi-token-speed-omp#readme",
+  "bugs": {
+    "url": "https://github.com/hootpy/pi-token-speed-omp/issues"
+  },
+  "files": [
+    "src/**",
+    "LICENSE.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "bun test ./src/commands/index.test.ts",
+    "check": "bun build ./src/index.ts --target=bun --packages=external --outdir=dist"
+  }
+}
